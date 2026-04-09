@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.playwrite-ie-uno {
+  font-family: "Playwrite IE", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.oswald-dos {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400px;
+  font-style: normal;
+}
+
+.caja{
+    display: flex;
+    height: 200px;
+    width: 400px;
+    background: #13f38b;
+    font-size: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #6b2a2a;
+    gap: 20px;
+
+}
+
+.navbar{
+    display: flex;
+    font-size: 45px;
+    justify-content: space-between;
+    height: 100px;
+    background: #0e5c38;
+}
+
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 100%;
+    font-size: 50px;
+    color: white;
+}
+
+.navlinks{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    color: white;
+}
+
+.navlinks a{
+    text-decoration: none;
+    color: white;
+    padding-right: 10px;
+}
+
+.navlinks a:hover{
+    color: #5bb0b4;
+    transition: 0.3s;
+}
